@@ -7,7 +7,7 @@ At this point the mapillary buttor should be attached to the toolbar.
 
 ## Define an alternate development directory 
 You can define a development directory putting the folder path in the environment variable QGIS_PLUGINPATH
-to do that go to options/system/environment and create the variable.
+to do that go to options/system/environment and create the variable. Keep in mind that the directory in the variable is the parent of the plugin directory
 
 ## Reload a plugin for testing it after a code update
 go to plugin/manage and install plugins... and check and uncheck the installed plugin
